@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #222222;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px 30px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 15px;
+    min-height: 60vh;
+}
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+.blok {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+}
+
+.statystyki {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.statystyki div {
+    flex: 1;
+}
+
+.statystyki strong {
+    display: block;
+    font-size: 32px;
+    color: #1e3a8a;
+}
+
+a {
+    color: #1e3a8a;
+}
+
+.przycisk {
+    background-color: #2563eb;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+}
+
+.szary {
+    background-color: #64748b;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.czerwony {
+    background-color: #dc2626;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #e2e8f0;
+    text-align: left;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+}
+
+tr.wykonane td {
+    color: #94a3b8;
+    text-decoration: line-through;
+}
+
+td.po-terminie {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+td form {
+    display: inline;
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    max-width: none;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    max-width: 600px;
+    border: 1px solid #cbd5e1;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.komunikat {
+    padding: 10px;
+    border: 1px solid;
+}
+
+.sukces {
+    background-color: #dcfce7;
+    color: #166534;
+    border-color: #86efac;
+}
+
+.blad {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-color: #fca5a5;
+}
+
+.blad-pola {
+    color: #dc2626;
+    margin: 3px 0 0 0;
+    font-size: 14px;
+}
